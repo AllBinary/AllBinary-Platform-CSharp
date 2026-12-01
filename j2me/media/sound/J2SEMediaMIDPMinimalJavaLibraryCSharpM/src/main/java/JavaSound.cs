@@ -89,7 +89,15 @@ namespace javax.sound.sampled
         }
     }
 
-    public interface Clip : Line
+    public interface DataLine : Line
+    {
+        public new class Info : Line.Info
+        {
+            public Info(System.Type lineClass, AudioFormat format) : base(lineClass, format) { }
+        }
+    }
+
+    public interface Clip : DataLine
     {
         void open(AudioInputStream stream);
         void close();

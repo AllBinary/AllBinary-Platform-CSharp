@@ -23,7 +23,7 @@ using BooleanControl = javax.sound.sampled.BooleanControl;
 using Clip = javax.sound.sampled.Clip;
 using Control = javax.sound.sampled.Control;
 using Type = javax.sound.sampled.Control.Type;
-using Info = javax.sound.sampled.Line.Info;
+using Info = javax.sound.sampled.DataLine.Info;
 using LineListener = javax.sound.sampled.LineListener;
 using LineUnavailableException = javax.sound.sampled.LineUnavailableException;
 

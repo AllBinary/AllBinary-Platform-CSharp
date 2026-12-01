@@ -67,7 +67,7 @@ public class AllBinaryMidlet : MIDlet, CommandListener
         string title = StringUtil.getInstance().EMPTY_STRING;
         if (newDisplay != NullCanvas.NULL_CANVAS) {
             title = newDisplay.getTitle();
-            this.logUtil.putF(new StringMaker().append(this.SETTING_).append(title).append(this._DISPLAY_).append(StringUtil.getInstance().toString(newDisplay)).ToString(), this, this.SET_DISPLAY);
+            this.logUtil.putF(new StringMaker().append(this.SETTING_).append((title ?? string.Empty)).append(this._DISPLAY_).append(StringUtil.getInstance().toString(newDisplay)).ToString(), this, this.SET_DISPLAY);
         }
         Display display = this.getDisplay();
         display.setCurrent(newDisplay);
